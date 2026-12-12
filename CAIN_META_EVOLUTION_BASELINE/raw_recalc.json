@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.meta.baseline.hda1_recalc.v1",
+ "salts": {
+  "A": {
+   "n": 30,
+   "human_solve": 0.821111,
+   "ai_sg_solve": 0.896667,
+   "paired": {
+    "n": 30,
+    "mean": 0.075556,
+    "sd": 0.032676,
+    "ci95": [
+     0.063356,
+     0.087755
+    ],
+    "t": 12.665
+   },
+   "full_ops_ratio": 1.878,
+   "ai_false_positives": 0,
+   "verdict_recomputed": "AI_DESIGN_BEATS_HUMAN_DESIGN"
+  },
+  "B": {
+   "n": 30,
+   "human_solve": 0.832222,
+   "ai_sg_solve": 0.891111,
+   "paired": {
+    "n": 30,
+    "mean": 0.058889,
+    "sd": 0.034667,
+    "ci95": [
+     0.045946,
+     0.071832
+    ],
+    "t": 9.304
+   },
+   "full_ops_ratio": 1.8647,
+   "ai_false_positives": 0,
+   "verdict_recomputed": "AI_DESIGN_BEATS_HUMAN_DESIGN"
+  }
+ }
+}

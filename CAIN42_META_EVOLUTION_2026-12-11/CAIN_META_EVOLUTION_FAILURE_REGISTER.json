@@ -1,0 +1,94 @@
+{
+  "schema": "cain42.meta_evolution_failure_register.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-12T05:03:59Z",
+  "entries": [
+    {
+      "id": "ME-FAIL-01",
+      "area": "RSI-SO-1 Prior Baseline",
+      "detail": "Prior 4-gen RSI-SO-1 end-to-end diff was +0.0200 (CI [-0.0248, +0.0648]), missing +0.04 SESOI; preserved verbatim."
+    },
+    {
+      "id": "ME-FAIL-02",
+      "area": "RSI-SO-2 Outcome Record",
+      "detail": "RSI-SO-2 preregistered verdict = SECOND_ORDER_RSI_PARTIALLY_SUPPORTED (3/4). Any unmet endpoint is reported honestly without post-hoc modification.",
+      "endpoints": {
+        "E1_END_TO_END_SECOND_ORDER": {
+          "pass": true,
+          "ops_ratio_vs_first_order": 1.006,
+          "fp": 0
+        },
+        "E2_META_POLICY_TRANSFER_GEN6": {
+          "pass": true
+        },
+        "E3_GENERATIONAL_PROGRESSION_PURE_MECH": {
+          "pass": false,
+          "pure_mech_slope": {
+            "n": 24,
+            "mean": 0.007275,
+            "sd": 0.01668,
+            "se": 0.003405,
+            "t": 2.1367,
+            "p_one_sided_approx": 0.016310301874052996,
+            "ci95_t": [
+              0.000231,
+              0.01432
+            ],
+            "ci95_boot": [
+              0.000661,
+              0.014153
+            ],
+            "cohens_d": 0.4362,
+            "wins": 14,
+            "ties": 2,
+            "losses": 8
+          },
+          "cs_policy_slope": {
+            "n": 24,
+            "mean": 0.012241,
+            "sd": 0.030311,
+            "se": 0.006187,
+            "t": 1.9785,
+            "p_one_sided_approx": 0.023938259248941503,
+            "ci95_t": [
+              -0.00056,
+              0.025042
+            ],
+            "ci95_boot": [
+              -7.9e-05,
+              0.023776
+            ],
+            "cohens_d": 0.4039,
+            "wins": 19,
+            "ties": 1,
+            "losses": 4
+          }
+        },
+        "E4_VS_COMPUTE_MATCHED_NONRECURSIVE": {
+          "pass": true,
+          "ops_ratio_vs_compute_control": 0.8068
+        }
+      }
+    },
+    {
+      "id": "ME-FAIL-03",
+      "area": "RSI-SO-3 Level-3 Boundary",
+      "detail": "RSI-SO-3 preregistered verdict = LEVEL3_META_EVOLUTION_PARTIALLY_SUPPORTED (Q1-Q0=+0.0104, CI=[-0.002088, 0.022921], ops_ratio=0.8583x)."
+    },
+    {
+      "id": "ME-FAIL-04",
+      "area": "Autonomous Scientist V3 Falsified Hypotheses",
+      "detail": "6/8 hypotheses falsified and rejected (including both negative controls SCI-02 & SCI-05, plus budget-starved SCI-03/06/07/08 at B=260)."
+    },
+    {
+      "id": "ME-FAIL-05",
+      "area": "5-Domain Transfer Boundaries",
+      "detail": "Unfamiliar automata_pattern solve rate = 0.8688 (not 100%); RANDOM_SEARCH had 2 false positives; discrete algorithmic substrate only \u2014 NOT broad general intelligence."
+    },
+    {
+      "id": "ME-FAIL-06",
+      "area": "External Independent Replication",
+      "detail": "0 external unaffiliated live executions completed yet."
+    }
+  ]
+}

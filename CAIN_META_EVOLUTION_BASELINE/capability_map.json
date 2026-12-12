@@ -1,0 +1,42 @@
+{
+ "A_first_order_improvement": {
+  "status": "VERIFIED_INTERNAL",
+  "evidence": "HDA-1 +0.0756/+0.0589; V2 +0.0733/+0.0733 vs AI_SG"
+ },
+ "B_autonomous_primitive_invention": {
+  "status": "PARTIAL_INTERNAL",
+  "evidence": "3 canonical primitives, 2 schemas, 1 redundant rejected; bounded grammar"
+ },
+ "C_knowledge_inheritance": {
+  "status": "PARTIAL_INTERNAL",
+  "evidence": "+0.0333 exactly one unlocked task"
+ },
+ "D_meta_discovery_transfer": {
+  "status": "NOT_ESTABLISHED",
+  "evidence": "V2 static; RSI meta-policy did not rediscover invention"
+ },
+ "E_second_order_recursive_improvement": {
+  "status": "NOT_SUPPORTED",
+  "evidence": "RSI-SO-1 +0.0175/+0.0200 below SESOI +0.05"
+ },
+ "F_generational_compounding": {
+  "status": "NOT_ESTABLISHED",
+  "evidence": "no positive replicable slope"
+ },
+ "G_cross_domain_transfer": {
+  "status": "PARTIAL_INTERNAL",
+  "evidence": "dynamic transfer positive but one constructed substrate"
+ },
+ "H_autonomous_scientific_discovery": {
+  "status": "NOT_ESTABLISHED",
+  "evidence": "no independent scientific-discovery engine"
+ },
+ "I_independent_reproducibility": {
+  "status": "NONE",
+  "evidence": "internal verifiers only; 0 external replications"
+ },
+ "J_governed_secure_execution": {
+  "status": "PARTIAL_INTERNAL",
+  "evidence": "fail-closed file/seed checks; MCPGate not in offline path"
+ }
+}

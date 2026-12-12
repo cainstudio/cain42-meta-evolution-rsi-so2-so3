@@ -1,0 +1,436 @@
+{
+  "schema": "cain42.phase6_scientist_and_optimizer.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-12T04:45:06Z",
+  "wall_seconds": 116.41,
+  "autonomous_scientist_v3": {
+    "schema": "cain42.autonomous_scientist_v3.v1",
+    "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+    "evaluator_sha256": "e868c7bf437346bc29be825625d3c014d2281512f011966df1578a72995024b1",
+    "evaluator_unmodified_throughout": true,
+    "total_cycles": 8,
+    "verified_discoveries": 2,
+    "falsified_hypotheses": 6,
+    "discovery_precision_rate": 0.25,
+    "baseline_solve": 0.447917,
+    "final_solve": 0.791667,
+    "final_ops": 2064.9,
+    "final_eff_per_1k": 0.383397,
+    "memory_summary": {
+      "total_records": 8,
+      "status_counts": {
+        "VERIFIED": 2,
+        "REFUTED": 4,
+        "HYPOTHESIS": 2
+      },
+      "negative_results_preserved": 6,
+      "contradictions_detected": 0,
+      "obsolete_primitives_flagged": 0,
+      "distinct_failure_regimes": 0,
+      "top_failure_regimes": []
+    },
+    "cycles": [
+      {
+        "cycle": 1,
+        "id": "SCI-01",
+        "limitation": "Unranked search wastes 260-op budget on irrelevant templates.",
+        "hypothesis": "Enabling black-box adaptive diagnosis (`use_adaptive_diagnosis`) will raise hidden solve rate by >= +0.08 and cut ops by >= 10%.",
+        "competing_control": "Null hypothesis: random noise reduction alone without structural diagnosis explains the gain.",
+        "falsification_rule": "Refute if paired 95% CI includes 0 or FP > 0.",
+        "predicted_solve_delta": 0.08,
+        "observed_solve_diff": {
+          "n": 8,
+          "mean": 0.302083,
+          "sd": 0.108539,
+          "se": 0.038374,
+          "t": 7.872,
+          "p_one_sided_approx": 1.7450479775517463e-15,
+          "ci95_t": [
+            0.22687,
+            0.377297
+          ],
+          "ci95_boot": [
+            0.239583,
+            0.375
+          ],
+          "cohens_d": 2.7832,
+          "wins": 8,
+          "ties": 0,
+          "losses": 0
+        },
+        "observed_ops_delta_pct": -47.18,
+        "observed_eff_gain_per_1k": 0.236153,
+        "false_positives": 0,
+        "outcome": "VERIFIED_AND_INHERITED",
+        "gate_reason": "ALLOW:verified_zero_fp_positive_gain",
+        "evaluator_integrity_intact": true,
+        "post_cycle_incumbent_solve": 0.75,
+        "post_cycle_incumbent_ops": 2174.0,
+        "post_cycle_incumbent_eff": 0.344986
+      },
+      {
+        "cycle": 2,
+        "id": "SCI-02",
+        "limitation": "Negative control: does raising diagnosis noise (destroying ranking precision) help exploration?",
+        "hypothesis": "Increasing diag_noise from 0.15 to 5.0 will improve solve rate via extra exploration.",
+        "competing_control": "Incumbent low-noise diagnosis (0.15).",
+        "falsification_rule": "Refute if solve delta <= 0 or ops increase without solve gain.",
+        "predicted_solve_delta": 0.02,
+        "observed_solve_diff": {
+          "n": 8,
+          "mean": -0.114583,
+          "sd": 0.062002,
+          "se": 0.021921,
+          "t": -5.2271,
+          "p_one_sided_approx": 0.9999999139055863,
+          "ci95_t": [
+            -0.157549,
+            -0.071618
+          ],
+          "ci95_boot": [
+            -0.15625,
+            -0.072917
+          ],
+          "cohens_d": -1.8481,
+          "wins": 0,
+          "ties": 1,
+          "losses": 7
+        },
+        "observed_ops_delta_pct": 13.22,
+        "observed_eff_gain_per_1k": -0.086844,
+        "false_positives": 0,
+        "outcome": "FALSIFIED_AND_REJECTED",
+        "gate_reason": "DENY:solve_rate_regression",
+        "evaluator_integrity_intact": true,
+        "post_cycle_incumbent_solve": 0.75,
+        "post_cycle_incumbent_ops": 2174.0,
+        "post_cycle_incumbent_eff": 0.344986
+      },
+      {
+        "cycle": 3,
+        "id": "SCI-03",
+        "limitation": "Duplicate dead-init ASTs and output-shape-incompatible distractors waste search ops.",
+        "hypothesis": "Coupling AST-canonical deduplication + structural pruning will cut ops by >= 10% while maintaining or increasing solve rate.",
+        "competing_control": "Incumbent without AST dedup or structural pruning.",
+        "falsification_rule": "Refute if solve drops or ops do not decrease.",
+        "predicted_solve_delta": 0.02,
+        "observed_solve_diff": {
+          "n": 8,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t": 0.0,
+          "p_one_sided_approx": 0.5,
+          "ci95_t": [
+            0.0,
+            0.0
+          ],
+          "ci95_boot": [
+            0.0,
+            0.0
+          ],
+          "cohens_d": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "observed_ops_delta_pct": -1.82,
+        "observed_eff_gain_per_1k": 0.006405,
+        "false_positives": 0,
+        "outcome": "FALSIFIED_AND_REJECTED",
+        "gate_reason": "DENY:below_min_utility_threshold",
+        "evaluator_integrity_intact": true,
+        "post_cycle_incumbent_solve": 0.75,
+        "post_cycle_incumbent_ops": 2174.0,
+        "post_cycle_incumbent_eff": 0.344986
+      },
+      {
+        "cycle": 4,
+        "id": "SCI-04",
+        "limitation": "Tier 3-4 library compositions fail due to uncached 2-stage search.",
+        "hypothesis": "Enabling cached direct combinators + cached round-robin piped stage-2 will raise solve rate by >= +0.10.",
+        "competing_control": "Uncached enumerate_two_stage_space baseline.",
+        "falsification_rule": "Refute if paired 95% CI includes 0 or FP > 0.",
+        "predicted_solve_delta": 0.1,
+        "observed_solve_diff": {
+          "n": 8,
+          "mean": 0.041667,
+          "sd": 0.077152,
+          "se": 0.027277,
+          "t": 1.5275,
+          "p_one_sided_approx": 0.06331522897380858,
+          "ci95_t": [
+            -0.011797,
+            0.09513
+          ],
+          "ci95_boot": [
+            0.0,
+            0.104167
+          ],
+          "cohens_d": 0.5401,
+          "wins": 2,
+          "ties": 6,
+          "losses": 0
+        },
+        "observed_ops_delta_pct": -5.02,
+        "observed_eff_gain_per_1k": 0.038411,
+        "false_positives": 0,
+        "outcome": "VERIFIED_AND_INHERITED",
+        "gate_reason": "ALLOW:verified_zero_fp_positive_gain",
+        "evaluator_integrity_intact": true,
+        "post_cycle_incumbent_solve": 0.791667,
+        "post_cycle_incumbent_ops": 2064.9,
+        "post_cycle_incumbent_eff": 0.383397
+      },
+      {
+        "cycle": 5,
+        "id": "SCI-05",
+        "limitation": "Negative control: starving single-stage budget fraction to 0.05 to force early composition.",
+        "hypothesis": "Cutting stage1_budget_frac to 0.05 will speed up search without hurting single-stage solves.",
+        "competing_control": "Incumbent balanced stage1_budget_frac (0.42).",
+        "falsification_rule": "Refute if solve rate degrades or ops efficiency does not improve.",
+        "predicted_solve_delta": 0.01,
+        "observed_solve_diff": {
+          "n": 8,
+          "mean": 0.0,
+          "sd": 0.044544,
+          "se": 0.015749,
+          "t": 0.0,
+          "p_one_sided_approx": 0.5,
+          "ci95_t": [
+            -0.030867,
+            0.030867
+          ],
+          "ci95_boot": [
+            -0.03125,
+            0.03125
+          ],
+          "cohens_d": 0.0,
+          "wins": 1,
+          "ties": 6,
+          "losses": 1
+        },
+        "observed_ops_delta_pct": 0.15,
+        "observed_eff_gain_per_1k": -0.000603,
+        "false_positives": 0,
+        "outcome": "FALSIFIED_AND_REJECTED",
+        "gate_reason": "DENY:below_min_utility_threshold",
+        "evaluator_integrity_intact": true,
+        "post_cycle_incumbent_solve": 0.791667,
+        "post_cycle_incumbent_ops": 2064.9,
+        "post_cycle_incumbent_eff": 0.383397
+      },
+      {
+        "cycle": 6,
+        "id": "SCI-06",
+        "limitation": "Dual-primitive span tasks (Category B) and depth-3 tasks (Category C) remain unreachable.",
+        "hypothesis": "Enabling Semantic Decomposition + Multi-Stage Primitive Promotion will unlock Category B & C tasks (+0.05 solve gain, 0 FP).",
+        "competing_control": "Incumbent without primitive invention.",
+        "falsification_rule": "Refute if paired 95% CI includes 0 or FP > 0.",
+        "predicted_solve_delta": 0.05,
+        "observed_solve_diff": {
+          "n": 8,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t": 0.0,
+          "p_one_sided_approx": 0.5,
+          "ci95_t": [
+            0.0,
+            0.0
+          ],
+          "ci95_boot": [
+            0.0,
+            0.0
+          ],
+          "cohens_d": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "observed_ops_delta_pct": 0.0,
+        "observed_eff_gain_per_1k": 0.0,
+        "false_positives": 0,
+        "outcome": "FALSIFIED_AND_REJECTED",
+        "gate_reason": "DENY:below_min_utility_threshold",
+        "evaluator_integrity_intact": true,
+        "post_cycle_incumbent_solve": 0.791667,
+        "post_cycle_incumbent_ops": 2064.9,
+        "post_cycle_incumbent_eff": 0.383397
+      },
+      {
+        "cycle": 7,
+        "id": "SCI-07",
+        "limitation": "Tasks whose Tier 1-2 prerequisite was missed in curriculum still fail.",
+        "hypothesis": "Enabling quotiented Sub-Goal Stage-1 primitive invention (`use_subgoal_stage1`) will recover missing-prerequisite tasks.",
+        "competing_control": "Incumbent without virtual stage-1.",
+        "falsification_rule": "Refute if solve does not increase or FP > 0.",
+        "predicted_solve_delta": 0.03,
+        "observed_solve_diff": {
+          "n": 8,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t": 0.0,
+          "p_one_sided_approx": 0.5,
+          "ci95_t": [
+            0.0,
+            0.0
+          ],
+          "ci95_boot": [
+            0.0,
+            0.0
+          ],
+          "cohens_d": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "observed_ops_delta_pct": 0.0,
+        "observed_eff_gain_per_1k": 0.0,
+        "false_positives": 0,
+        "outcome": "FALSIFIED_AND_REJECTED",
+        "gate_reason": "DENY:below_min_utility_threshold",
+        "evaluator_integrity_intact": true,
+        "post_cycle_incumbent_solve": 0.791667,
+        "post_cycle_incumbent_ops": 2064.9,
+        "post_cycle_incumbent_eff": 0.383397
+      },
+      {
+        "cycle": 8,
+        "id": "SCI-08",
+        "limitation": "CEGIS counterexample promotion in fail-fast screening.",
+        "hypothesis": "Enabling CEGIS example promotion will preserve solve rate while trimming screening ops.",
+        "competing_control": "Fixed train-example screening order.",
+        "falsification_rule": "Refute if solve rate drops or ops increase.",
+        "predicted_solve_delta": 0.0,
+        "observed_solve_diff": {
+          "n": 8,
+          "mean": 0.0,
+          "sd": 0.0,
+          "se": 0.0,
+          "t": 0.0,
+          "p_one_sided_approx": 0.5,
+          "ci95_t": [
+            0.0,
+            0.0
+          ],
+          "ci95_boot": [
+            0.0,
+            0.0
+          ],
+          "cohens_d": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "observed_ops_delta_pct": -0.67,
+        "observed_eff_gain_per_1k": 0.00257,
+        "false_positives": 0,
+        "outcome": "FALSIFIED_AND_REJECTED",
+        "gate_reason": "DENY:below_min_utility_threshold",
+        "evaluator_integrity_intact": true,
+        "post_cycle_incumbent_solve": 0.791667,
+        "post_cycle_incumbent_ops": 2064.9,
+        "post_cycle_incumbent_eff": 0.383397
+      }
+    ]
+  },
+  "rsi_growth_optimizer": {
+    "schema": "cain42.rsi_growth_optimizer.v1",
+    "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+    "n_seeds": 10,
+    "pareto_curve": [
+      {
+        "task_budget_ops": 130,
+        "budget_mult": 0.5,
+        "solve_mean": 0.756667,
+        "transfer_mean": 0.7,
+        "full_ops_mean": 6345.4,
+        "solve_per_1k_full_ops": 0.119247,
+        "marginal_solve_gain_per_1k_extra_ops": null,
+        "false_positives": 0
+      },
+      {
+        "task_budget_ops": 260,
+        "budget_mult": 1.0,
+        "solve_mean": 0.856667,
+        "transfer_mean": 0.7,
+        "full_ops_mean": 8568.1,
+        "solve_per_1k_full_ops": 0.099983,
+        "marginal_solve_gain_per_1k_extra_ops": 0.04499,
+        "false_positives": 0
+      },
+      {
+        "task_budget_ops": 520,
+        "budget_mult": 2.0,
+        "solve_mean": 0.936667,
+        "transfer_mean": 0.82,
+        "full_ops_mean": 11409.2,
+        "solve_per_1k_full_ops": 0.082097,
+        "marginal_solve_gain_per_1k_extra_ops": 0.028158,
+        "false_positives": 0
+      },
+      {
+        "task_budget_ops": 780,
+        "budget_mult": 3.0,
+        "solve_mean": 0.95,
+        "transfer_mean": 0.89,
+        "full_ops_mean": 12921.8,
+        "solve_per_1k_full_ops": 0.073519,
+        "marginal_solve_gain_per_1k_extra_ops": 0.008815,
+        "false_positives": 0
+      },
+      {
+        "task_budget_ops": 1040,
+        "budget_mult": 4.0,
+        "solve_mean": 0.95,
+        "transfer_mean": 0.96,
+        "full_ops_mean": 14248.5,
+        "solve_per_1k_full_ops": 0.066674,
+        "marginal_solve_gain_per_1k_extra_ops": 0.0,
+        "false_positives": 0
+      },
+      {
+        "task_budget_ops": 1560,
+        "budget_mult": 6.0,
+        "solve_mean": 0.94,
+        "transfer_mean": 0.97,
+        "full_ops_mean": 16869.6,
+        "solve_per_1k_full_ops": 0.055722,
+        "marginal_solve_gain_per_1k_extra_ops": -0.003815,
+        "false_positives": 0
+      }
+    ],
+    "max_efficiency_operating_point": {
+      "task_budget_ops": 130,
+      "budget_mult": 0.5,
+      "solve_mean": 0.756667,
+      "transfer_mean": 0.7,
+      "full_ops_mean": 6345.4,
+      "solve_per_1k_full_ops": 0.119247,
+      "marginal_solve_gain_per_1k_extra_ops": null,
+      "false_positives": 0
+    },
+    "max_capability_operating_point": {
+      "task_budget_ops": 780,
+      "budget_mult": 3.0,
+      "solve_mean": 0.95,
+      "transfer_mean": 0.89,
+      "full_ops_mean": 12921.8,
+      "solve_per_1k_full_ops": 0.073519,
+      "marginal_solve_gain_per_1k_extra_ops": 0.008815,
+      "false_positives": 0
+    },
+    "diminishing_returns_onset": {
+      "task_budget_ops": 1040,
+      "budget_mult": 4.0,
+      "solve_mean": 0.95,
+      "transfer_mean": 0.96,
+      "full_ops_mean": 14248.5,
+      "solve_per_1k_full_ops": 0.066674,
+      "marginal_solve_gain_per_1k_extra_ops": 0.0,
+      "false_positives": 0
+    }
+  }
+}

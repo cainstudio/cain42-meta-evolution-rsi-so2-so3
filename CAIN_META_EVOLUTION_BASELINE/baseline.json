@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.meta.baseline.v1",
+ "generated_at": "2026-12-11T23:42:11Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "git_commit": "493730de35deeea8bece39c2e5a6c0ee97001741",
+ "environment": {
+  "python": "3.14.4",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43"
+ },
+ "checks": {
+  "hda_prereg_sha256": "9bb37913dc7330d7c60b8108318cf4308dbf97a66d157bf35478a292a4cf06d6",
+  "hda_raw_sha256": "7bd0b6cdf97881a30f18e51b42eca4945b1d4b403c0766c57e8e6e78c8a69018",
+  "hda_results_sha256": "71d00f6cef248a0e7ec96e51da8bf1fd2d15a3ceeb240b7047631ddc972f0e55",
+  "hda_frozen_hashes_match": true,
+  "hda_timestamp_ok": true,
+  "hda_offline_verifier_pass": true
+ },
+ "hda1_recalc": {
+  "schema": "cain42.meta.baseline.hda1_recalc.v1",
+  "salts": {
+   "A": {
+    "n": 30,
+    "human_solve": 0.821111,
+    "ai_sg_solve": 0.896667,
+    "paired": {
+     "n": 30,
+     "mean": 0.075556,
+     "sd": 0.032676,
+     "ci95": [
+      0.063356,
+      0.087755
+     ],
+     "t": 12.665
+    },
+    "full_ops_ratio": 1.878,
+    "ai_false_positives": 0,
+    "verdict_recomputed": "AI_DESIGN_BEATS_HUMAN_DESIGN"
+   },
+   "B": {
+    "n": 30,
+    "human_solve": 0.832222,
+    "ai_sg_solve": 0.891111,
+    "paired": {
+     "n": 30,
+     "mean": 0.058889,
+     "sd": 0.034667,
+     "ci95": [
+      0.045946,
+      0.071832
+     ],
+     "t": 9.304
+    },
+    "full_ops_ratio": 1.8647,
+    "ai_false_positives": 0,
+    "verdict_recomputed": "AI_DESIGN_BEATS_HUMAN_DESIGN"
+   }
+  }
+ },
+ "existing_verdicts": {
+  "HDA1": "AI_DESIGN_BEATS_HUMAN_DESIGN",
+  "V2": "V2_BEATS_AI_SG_AND_HUMAN_DESIGN",
+  "RSI_SO_1": "SECOND_ORDER_RSI_NOT_SUPPORTED"
+ },
+ "evidence_sha256": {
+  "v2_prereg": "5285b9584b66a5e1f4642d4a84527835c25c973fdf4b565fafc24581e42410fb",
+  "v2_results": "b44f3e71a7f4a4078d1cf4a43c4bc1be02ea42c2166d16233459c618fbdbb23b",
+  "primitive_registry": "311d946898ae3d2fcadb8e3de2320d659a322e928a0d6e0313914d5db0270fb1"
+ },
+ "epistemic_classes": {
+  "verified_artifact": "hash/seed/timestamp checks pass",
+  "internally_reproduced": "recomputed from raw rows by this script",
+  "external_attestation": "none for the RSI mission",
+  "independently_executed": "none"
+ }
+}

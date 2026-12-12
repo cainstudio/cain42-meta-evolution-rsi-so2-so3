@@ -1,0 +1,46 @@
+{
+  "schema": "cain42.rsi_so3.preregistration.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study_id": "RSI-SO-3",
+  "organization": "FIRME AI CORPORATION",
+  "frozen_at": "2026-12-12T05:01:56Z",
+  "n_seeds": 16,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720689,
+    "randomness": "1bfc291496e4acc68a6cba451e200e3d5a18e70ccbf291af703db48e75698f6f"
+  },
+  "seeds": [
+    883078,
+    909338,
+    930834,
+    883622,
+    923584,
+    935702,
+    920408,
+    959504,
+    905147,
+    894255,
+    943279,
+    914598,
+    892491,
+    955891,
+    954340,
+    889103
+  ],
+  "arms": [
+    "LEVEL3_META_EVOLVER_Q1",
+    "LEVEL2_STATIC_Q0",
+    "LEVEL1_STATIC_P0",
+    "NONRECURSIVE_COMPUTE_CONTROL"
+  ],
+  "primary_hypothesis": {
+    "id": "H_L3_Q1_vs_Q0",
+    "treatment": "LEVEL3_META_EVOLVER_Q1",
+    "control": "LEVEL2_STATIC_Q0",
+    "sesoi": 0.03,
+    "max_ops_ratio": 1.1,
+    "rule": "LEVEL3_META_EVOLUTION_SUPPORTED_IN_BENCHMARK iff mean(Q1 - Q0 final solve) >= 0.03 AND 95% CI low > 0 AND Holm p<0.05 AND ops_ratio <= 1.10 AND FP==0. If Q1 beats Q0 on policy convergence or cold-start P transfer without crossing E2E SESOI, report LEVEL3_META_EVOLUTION_PARTIALLY_SUPPORTED. Otherwise report LEVEL3_META_EVOLUTION_NOT_SUPPORTED."
+  },
+  "code_sha256": "ac96394fd38f0885772a7e37e089e8e3d30ad6cbf3a392b79ce991c0eb6e1af3"
+}

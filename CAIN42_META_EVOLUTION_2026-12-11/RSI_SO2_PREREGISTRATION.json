@@ -1,0 +1,91 @@
+{
+  "schema": "cain42.rsi_so2.preregistration.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study_id": "RSI-SO-2",
+  "organization": "FIRME AI CORPORATION",
+  "frozen_at": "2026-12-12T04:52:02Z",
+  "n_seeds": 24,
+  "n_generations": 6,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720670,
+    "randomness": "8a2d82b847a7c26c0ea3fff6e8a584178749f14ecc4acc9d328cdb53a0d54b74"
+  },
+  "seeds": [
+    889799,
+    866231,
+    883424,
+    911574,
+    919825,
+    939804,
+    873077,
+    947402,
+    905223,
+    913249,
+    879957,
+    914796,
+    915997,
+    886170,
+    869957,
+    936194,
+    865985,
+    945939,
+    860256,
+    899876,
+    890818,
+    888362,
+    897903,
+    912698
+  ],
+  "arms": [
+    "FULL_RECURSIVE_META_V3",
+    "FIRST_ORDER_STATIC_V3",
+    "HUMAN_DESIGNED_META",
+    "FROZEN_META_NO_UPDATES",
+    "NO_INHERITANCE",
+    "NO_FAILURE_MEMORY",
+    "NO_PRIMITIVE_INVENTION",
+    "NO_META_DIAGNOSIS",
+    "RANDOM_META_UPDATES",
+    "COMPUTE_MATCHED_SEARCH_CONTROL"
+  ],
+  "primary_endpoints": {
+    "E1_END_TO_END_SECOND_ORDER": {
+      "treatment": "FULL_RECURSIVE_META_V3",
+      "control": "FIRST_ORDER_STATIC_V3",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.04,
+      "max_actual_compute_ratio": 1.1,
+      "require_zero_fp": true
+    },
+    "E2_META_POLICY_TRANSFER_GEN6": {
+      "treatment": "FULL_RECURSIVE_META_V3",
+      "control": "FIRST_ORDER_STATIC_V3",
+      "metric": "cs_policy_gen6_solve",
+      "sesoi": 0.04
+    },
+    "E3_GENERATIONAL_PROGRESSION_PURE_MECH": {
+      "arm": "FULL_RECURSIVE_META_V3",
+      "metric": "pure_mech_gen6 - pure_mech_gen1 AND positive linear slope across Gens 1..6",
+      "sesoi_gen6_minus_gen1": 0.05
+    },
+    "E4_VS_COMPUTE_MATCHED_NONRECURSIVE": {
+      "treatment": "FULL_RECURSIVE_META_V3",
+      "control": "COMPUTE_MATCHED_SEARCH_CONTROL",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05,
+      "max_actual_compute_ratio": 1.1
+    }
+  },
+  "multiplicity_correction": "Holm-Bonferroni FWER control at alpha=0.05 across all 10 preregistered hypotheses",
+  "decision_rule": "SECOND_ORDER_RSI_SUPPORTED_IN_BENCHMARK iff ALL FOUR primary endpoints pass (E1 >= +0.04 & Holm p<0.05 & compute_ratio<=1.10 & FP=0; E2 >= +0.04 & Holm p<0.05; E3 Gen6-Gen1 >= +0.05 & slope CI>0 & Holm p<0.05; E4 >= +0.05 & Holm p<0.05 & compute_ratio<=1.10). If >=2 primary endpoints pass with 0 FP, report SECOND_ORDER_RSI_PARTIALLY_SUPPORTED. Otherwise report SECOND_ORDER_RSI_NOT_SUPPORTED. AGI and Level E remain NOT ESTABLISHED regardless of outcome.",
+  "stopping_rule": "Every (arm, seed) runs exactly once (240 runs total). No optional stopping, no seed exclusion.",
+  "code_hashes": {
+    "cain/meta_evo_v3/failure_memory_v3.py": "dd14db7d619419478c82a5989ce227ec2dd97567cddd7af50d09e5c5c4caff57",
+    "cain/meta_evo_v3/primitive_inventor_v4.py": "9e4f4960a62e20093be99437358f01164da9f93bc2782a123682d8e4a27ec159",
+    "cain/meta_evo_v3/meta_discovery_v3.py": "3268295d7ee013acea600bdb756ad7808366ff876e727111a579c938a25d4d66",
+    "cain/meta_evo_v3/phase4_rsi_so2.py": "838fca5b3f1b0ec052cbd529d0ff04e1f8c316f165c610f4b799c51a8969d020",
+    "cain/hda2_rsi/stream_v2.py": "fa771815e9ce7c493e257f9d7e6a3186bfb3f26fc9070bd638ac1e7efd5959df",
+    "cain/hda2_rsi/primitive_inventor.py": "562ed156c8a28234de74864d2dab39dd5f97d089fa07cffe0b5c870736bc2d37"
+  }
+}

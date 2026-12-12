@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.meta.baseline.dependency_map.v1",
+ "frozen_engine": [
+  "cain/ksr81r/engine.py",
+  "cain/ksr81r/micro_ir.py",
+  "cain/ksr81r/domains.py",
+  "cain/ksr81r/diagnosis.py",
+  "cain/ksr81r/meta.py"
+ ],
+ "v2_layer": [
+  "cain/rsi42/ext_ir.py",
+  "cain/rsi42/inventor.py",
+  "cain/rsi42/stream_v2.py",
+  "cain/rsi42/experiment.py",
+  "cain/rsi42/rsi_loop.py"
+ ],
+ "evidence": [
+  "artifacts/hda/",
+  "CAIN42_RSI_2026-12-12/"
+ ],
+ "new_v3_targets": [
+  "hard-probe mining",
+  "causal operator attribution",
+  "failure memory",
+  "meta-policy improvement",
+  "compute-matched second-order test"
+ ]
+}

@@ -1,0 +1,4808 @@
+{
+  "schema": "cain42.five_domain_transfer.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-12T04:44:29Z",
+  "wall_seconds": 29.03,
+  "seeds": [
+    771019,
+    841929,
+    831675,
+    801900,
+    794745,
+    806729,
+    852305,
+    776361,
+    811409,
+    855819,
+    799343,
+    783944,
+    857083,
+    784475,
+    781498,
+    847851
+  ],
+  "domains": [
+    "algebraic",
+    "graph",
+    "sequential",
+    "dynamic",
+    "automata_pattern"
+  ],
+  "heldout_unseen_domains": [
+    "dynamic",
+    "automata_pattern"
+  ],
+  "epistemic_limit": "5 structurally distinct discrete algorithmic domains (2 held-out unseen); does NOT claim broad general intelligence outside discrete sequential/relational/automata computation.",
+  "arms": {
+    "FULL_EVOLVED_CAIN_V3": {
+      "n_seeds": 16,
+      "mean_5domain_solve": 0.93125,
+      "mean_heldout_2domain_solve": 0.86875,
+      "full_ops_mean": 9009.8,
+      "solve_per_1k_full_ops": 0.10336,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": {
+          "solve_mean": 0.9688,
+          "zero_shot_mean": 0.6562,
+          "ops_mean": 1101.8
+        },
+        "graph": {
+          "solve_mean": 0.9812,
+          "zero_shot_mean": 0.675,
+          "ops_mean": 543.2
+        },
+        "sequential": {
+          "solve_mean": 0.9688,
+          "zero_shot_mean": 0.6625,
+          "ops_mean": 1361.7
+        },
+        "dynamic": {
+          "solve_mean": 0.8688,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 2056.9
+        },
+        "automata_pattern": {
+          "solve_mean": 0.8688,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 2380.6
+        }
+      }
+    },
+    "FROZEN_CAIN_M0": {
+      "n_seeds": 16,
+      "mean_5domain_solve": 0.8575,
+      "mean_heldout_2domain_solve": 0.834375,
+      "full_ops_mean": 8483.6,
+      "solve_per_1k_full_ops": 0.101078,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": {
+          "solve_mean": 0.9,
+          "zero_shot_mean": 0.6562,
+          "ops_mean": 1249.7
+        },
+        "graph": {
+          "solve_mean": 0.8438,
+          "zero_shot_mean": 0.6312,
+          "ops_mean": 417.8
+        },
+        "sequential": {
+          "solve_mean": 0.875,
+          "zero_shot_mean": 0.6625,
+          "ops_mean": 1195.5
+        },
+        "dynamic": {
+          "solve_mean": 0.8688,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 1916.8
+        },
+        "automata_pattern": {
+          "solve_mean": 0.8,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 2172.6
+        }
+      }
+    },
+    "HUMAN_DESIGNED_BASELINE": {
+      "n_seeds": 16,
+      "mean_5domain_solve": 0.76375,
+      "mean_heldout_2domain_solve": 0.7625,
+      "full_ops_mean": 14574.0,
+      "solve_per_1k_full_ops": 0.052405,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": {
+          "solve_mean": 0.9,
+          "zero_shot_mean": 0.6562,
+          "ops_mean": 1234.3
+        },
+        "graph": {
+          "solve_mean": 0.6,
+          "zero_shot_mean": 0.5312,
+          "ops_mean": 2727.6
+        },
+        "sequential": {
+          "solve_mean": 0.7938,
+          "zero_shot_mean": 0.625,
+          "ops_mean": 1980.2
+        },
+        "dynamic": {
+          "solve_mean": 0.775,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 2929.1
+        },
+        "automata_pattern": {
+          "solve_mean": 0.75,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 2623.5
+        }
+      }
+    },
+    "RANDOM_SEARCH": {
+      "n_seeds": 16,
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.759375,
+      "full_ops_mean": 20272.3,
+      "solve_per_1k_full_ops": 0.036503,
+      "false_positives": 2,
+      "per_domain": {
+        "algebraic": {
+          "solve_mean": 0.8187,
+          "zero_shot_mean": 0.6,
+          "ops_mean": 2086.6
+        },
+        "graph": {
+          "solve_mean": 0.6,
+          "zero_shot_mean": 0.5312,
+          "ops_mean": 2802.6
+        },
+        "sequential": {
+          "solve_mean": 0.7625,
+          "zero_shot_mean": 0.5875,
+          "ops_mean": 2242.2
+        },
+        "dynamic": {
+          "solve_mean": 0.7688,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 3471.5
+        },
+        "automata_pattern": {
+          "solve_mean": 0.75,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 2853.4
+        }
+      }
+    },
+    "COMPUTE_MATCHED_NONRECURSIVE": {
+      "n_seeds": 16,
+      "mean_5domain_solve": 0.79,
+      "mean_heldout_2domain_solve": 0.81875,
+      "full_ops_mean": 17041.8,
+      "solve_per_1k_full_ops": 0.046357,
+      "false_positives": 0,
+      "per_domain": {
+        "algebraic": {
+          "solve_mean": 0.9,
+          "zero_shot_mean": 0.6562,
+          "ops_mean": 1478.7
+        },
+        "graph": {
+          "solve_mean": 0.6,
+          "zero_shot_mean": 0.5312,
+          "ops_mean": 2914.6
+        },
+        "sequential": {
+          "solve_mean": 0.8125,
+          "zero_shot_mean": 0.625,
+          "ops_mean": 2347.6
+        },
+        "dynamic": {
+          "solve_mean": 0.8625,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 3799.3
+        },
+        "automata_pattern": {
+          "solve_mean": 0.775,
+          "zero_shot_mean": 0.0,
+          "ops_mean": 3250.0
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "FULL_vs_FROZEN_CAIN_M0": {
+      "all_5_domains": {
+        "n": 16,
+        "mean": 0.07375,
+        "sd": 0.028954,
+        "se": 0.007238,
+        "t": 10.1886,
+        "p_one_sided_approx": 1.1149907793019196e-24,
+        "ci95_t": [
+          0.058325,
+          0.089175
+        ],
+        "ci95_boot": [
+          0.06,
+          0.0875
+        ],
+        "cohens_d": 2.5471,
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "heldout_2_domains": {
+        "n": 16,
+        "mean": 0.034375,
+        "sd": 0.023936,
+        "se": 0.005984,
+        "t": 5.7446,
+        "p_one_sided_approx": 4.60794360062814e-09,
+        "ci95_t": [
+          0.021623,
+          0.047127
+        ],
+        "ci95_boot": [
+          0.021875,
+          0.04375
+        ],
+        "cohens_d": 1.4361,
+        "wins": 11,
+        "ties": 5,
+        "losses": 0
+      },
+      "automata_pattern_unfamiliar": {
+        "n": 16,
+        "mean": 0.06875,
+        "sd": 0.047871,
+        "se": 0.011968,
+        "t": 5.7446,
+        "p_one_sided_approx": 4.60794360062814e-09,
+        "ci95_t": [
+          0.043247,
+          0.094253
+        ],
+        "ci95_boot": [
+          0.04375,
+          0.0875
+        ],
+        "cohens_d": 1.4361,
+        "wins": 11,
+        "ties": 5,
+        "losses": 0
+      },
+      "dynamic_unseen": {
+        "n": 16,
+        "mean": 0.0,
+        "sd": 0.0,
+        "se": 0.0,
+        "t": 0.0,
+        "p_one_sided_approx": 0.5,
+        "ci95_t": [
+          0.0,
+          0.0
+        ],
+        "ci95_boot": [
+          0.0,
+          0.0
+        ],
+        "cohens_d": 0.0,
+        "wins": 0,
+        "ties": 16,
+        "losses": 0
+      },
+      "full_ops_ratio": 1.062
+    },
+    "FULL_vs_HUMAN_DESIGNED_BASELINE": {
+      "all_5_domains": {
+        "n": 16,
+        "mean": 0.1675,
+        "sd": 0.032558,
+        "se": 0.008139,
+        "t": 20.5789,
+        "p_one_sided_approx": 2.1215862134777632e-94,
+        "ci95_t": [
+          0.150155,
+          0.184845
+        ],
+        "ci95_boot": [
+          0.1525,
+          0.1825
+        ],
+        "cohens_d": 5.1447,
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "heldout_2_domains": {
+        "n": 16,
+        "mean": 0.10625,
+        "sd": 0.051235,
+        "se": 0.012809,
+        "t": 8.2952,
+        "p_one_sided_approx": 5.4223853758671744e-17,
+        "ci95_t": [
+          0.078955,
+          0.133545
+        ],
+        "ci95_boot": [
+          0.084375,
+          0.128125
+        ],
+        "cohens_d": 2.0738,
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "automata_pattern_unfamiliar": {
+        "n": 16,
+        "mean": 0.11875,
+        "sd": 0.054391,
+        "se": 0.013598,
+        "t": 8.7331,
+        "p_one_sided_approx": 1.2385716001893322e-18,
+        "ci95_t": [
+          0.089773,
+          0.147727
+        ],
+        "ci95_boot": [
+          0.09375,
+          0.14375
+        ],
+        "cohens_d": 2.1833,
+        "wins": 15,
+        "ties": 1,
+        "losses": 0
+      },
+      "dynamic_unseen": {
+        "n": 16,
+        "mean": 0.09375,
+        "sd": 0.085391,
+        "se": 0.021348,
+        "t": 4.3916,
+        "p_one_sided_approx": 5.627263826921055e-06,
+        "ci95_t": [
+          0.048258,
+          0.139242
+        ],
+        "ci95_boot": [
+          0.05625,
+          0.1375
+        ],
+        "cohens_d": 1.0979,
+        "wins": 10,
+        "ties": 6,
+        "losses": 0
+      },
+      "full_ops_ratio": 0.6182
+    },
+    "FULL_vs_RANDOM_SEARCH": {
+      "all_5_domains": {
+        "n": 16,
+        "mean": 0.19125,
+        "sd": 0.047311,
+        "se": 0.011828,
+        "t": 16.1696,
+        "p_one_sided_approx": 4.132210891248863e-59,
+        "ci95_t": [
+          0.166045,
+          0.216455
+        ],
+        "ci95_boot": [
+          0.16875,
+          0.2125
+        ],
+        "cohens_d": 4.0424,
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "heldout_2_domains": {
+        "n": 16,
+        "mean": 0.109375,
+        "sd": 0.06638,
+        "se": 0.016595,
+        "t": 6.5909,
+        "p_one_sided_approx": 2.186116770596645e-11,
+        "ci95_t": [
+          0.074011,
+          0.144739
+        ],
+        "ci95_boot": [
+          0.075,
+          0.140625
+        ],
+        "cohens_d": 1.6477,
+        "wins": 14,
+        "ties": 2,
+        "losses": 0
+      },
+      "automata_pattern_unfamiliar": {
+        "n": 16,
+        "mean": 0.11875,
+        "sd": 0.075,
+        "se": 0.01875,
+        "t": 6.3333,
+        "p_one_sided_approx": 1.199602261558218e-10,
+        "ci95_t": [
+          0.078794,
+          0.158706
+        ],
+        "ci95_boot": [
+          0.08125,
+          0.15625
+        ],
+        "cohens_d": 1.5833,
+        "wins": 13,
+        "ties": 3,
+        "losses": 0
+      },
+      "dynamic_unseen": {
+        "n": 16,
+        "mean": 0.1,
+        "sd": 0.089443,
+        "se": 0.022361,
+        "t": 4.4721,
+        "p_one_sided_approx": 3.872108215522048e-06,
+        "ci95_t": [
+          0.052349,
+          0.147651
+        ],
+        "ci95_boot": [
+          0.05625,
+          0.1375
+        ],
+        "cohens_d": 1.118,
+        "wins": 12,
+        "ties": 3,
+        "losses": 1
+      },
+      "full_ops_ratio": 0.4444
+    },
+    "FULL_vs_COMPUTE_MATCHED_NONRECURSIVE": {
+      "all_5_domains": {
+        "n": 16,
+        "mean": 0.14125,
+        "sd": 0.03304,
+        "se": 0.00826,
+        "t": 17.1003,
+        "p_one_sided_approx": 7.38364672938382e-66,
+        "ci95_t": [
+          0.123648,
+          0.158852
+        ],
+        "ci95_boot": [
+          0.12625,
+          0.1575
+        ],
+        "cohens_d": 4.2751,
+        "wins": 16,
+        "ties": 0,
+        "losses": 0
+      },
+      "heldout_2_domains": {
+        "n": 16,
+        "mean": 0.05,
+        "sd": 0.068313,
+        "se": 0.017078,
+        "t": 2.9277,
+        "p_one_sided_approx": 0.0017073955890589017,
+        "ci95_t": [
+          0.013606,
+          0.086394
+        ],
+        "ci95_boot": [
+          0.01875,
+          0.08125
+        ],
+        "cohens_d": 0.7319,
+        "wins": 10,
+        "ties": 4,
+        "losses": 2
+      },
+      "automata_pattern_unfamiliar": {
+        "n": 16,
+        "mean": 0.09375,
+        "sd": 0.057373,
+        "se": 0.014343,
+        "t": 6.5362,
+        "p_one_sided_approx": 3.155707523778015e-11,
+        "ci95_t": [
+          0.063185,
+          0.124315
+        ],
+        "ci95_boot": [
+          0.06875,
+          0.11875
+        ],
+        "cohens_d": 1.634,
+        "wins": 13,
+        "ties": 3,
+        "losses": 0
+      },
+      "dynamic_unseen": {
+        "n": 16,
+        "mean": 0.00625,
+        "sd": 0.099791,
+        "se": 0.024948,
+        "t": 0.2505,
+        "p_one_sided_approx": 0.4010916663393363,
+        "ci95_t": [
+          -0.046914,
+          0.059414
+        ],
+        "ci95_boot": [
+          -0.0375,
+          0.05625
+        ],
+        "cohens_d": 0.0626,
+        "wins": 4,
+        "ties": 7,
+        "losses": 5
+      },
+      "full_ops_ratio": 0.5287
+    }
+  },
+  "automata_pattern_per_task_solve_FULL": {
+    "aut_total_variation": 1.0,
+    "aut_abs_energy_scan": 1.0,
+    "aut_clamped_accumulator": 1.0,
+    "aut_strict_rise_streak": 1.0,
+    "aut_cross_down_events": 1.0,
+    "aut_trough_rise_envelope": 1.0,
+    "aut_window_min_dip": 1.0,
+    "aut_envelope_oscillation_span": 0.0,
+    "aut_clamped_state_flips": 1.0,
+    "aut_clamped_drawdown": 0.6875
+  },
+  "negative_transfer_seed_counts_vs_human": {
+    "algebraic": 0,
+    "graph": 0,
+    "sequential": 0,
+    "dynamic": 0,
+    "automata_pattern": 0
+  },
+  "raw_rows": [
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 771019,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1200
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 683
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1635
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1919
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2456,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.9,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 9329,
+      "false_positives": 0,
+      "wall_seconds": 1.501
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 841929,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1338
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 679
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1149
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1785
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2579,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.9,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 9011,
+      "false_positives": 0,
+      "wall_seconds": 1.479
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 831675,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1276
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 364
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1207
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2265
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2474,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.9,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 9007,
+      "false_positives": 0,
+      "wall_seconds": 1.672
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 801900,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 877
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 429
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1914
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2316
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2283,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.92,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 9134,
+      "false_positives": 0,
+      "wall_seconds": 1.671
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 794745,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1002
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 413
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1123
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2210
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2382,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.96,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 8895,
+      "false_positives": 0,
+      "wall_seconds": 1.625
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 806729,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1008
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 291
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 983
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2262
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2456,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.96,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 8587,
+      "false_positives": 0,
+      "wall_seconds": 1.546
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 852305,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 1518
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 418
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 1213
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2388
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2454,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.9,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 9785,
+      "false_positives": 0,
+      "wall_seconds": 1.656
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 776361,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1033
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 514
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 967
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1435
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2304,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.98,
+      "mean_heldout_2domain_solve": 0.95,
+      "full_ops": 8084,
+      "false_positives": 0,
+      "wall_seconds": 1.608
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 811409,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1211
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 882
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1348
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2251
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2475,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.9,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 9421,
+      "false_positives": 0,
+      "wall_seconds": 1.575
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 855819,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 970
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 420
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1369
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1793
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2260,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.96,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 8144,
+      "false_positives": 0,
+      "wall_seconds": 1.736
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 799343,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1016
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 424
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1307
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2348
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2304,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.94,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 9187,
+      "false_positives": 0,
+      "wall_seconds": 1.996
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 783944,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 988
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 490
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 1735
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2095
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2315,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.94,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 9121,
+      "false_positives": 0,
+      "wall_seconds": 1.798
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 857083,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1085
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 912
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1517
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1625
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2402,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.92,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 9440,
+      "false_positives": 0,
+      "wall_seconds": 1.823
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 784475,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 981
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 305
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1265
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2212
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2360,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.92,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 8652,
+      "false_positives": 0,
+      "wall_seconds": 1.567
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 781498,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 980
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 355
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1129
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1888
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2288,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.96,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 8263,
+      "false_positives": 0,
+      "wall_seconds": 1.417
+    },
+    {
+      "arm": "FULL_EVOLVED_CAIN_V3",
+      "seed": 847851,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1146
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1112
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1926
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2118
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2298,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": true
+          }
+        }
+      },
+      "mean_5domain_solve": 0.94,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 10097,
+      "false_positives": 0,
+      "wall_seconds": 1.97
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 771019,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1200
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 263
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1333
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1919
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2097,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.88,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 8248,
+      "false_positives": 0,
+      "wall_seconds": 1.626
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 841929,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1338
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 266
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1103
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1493
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2274,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.88,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 7955,
+      "false_positives": 0,
+      "wall_seconds": 1.44
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 831675,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1276
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 266
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1035
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1966
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2114,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.86,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 8078,
+      "false_positives": 0,
+      "wall_seconds": 1.388
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 801900,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 1099
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 269
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1610
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2316
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2088,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.84,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 8697,
+      "false_positives": 0,
+      "wall_seconds": 1.594
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 794745,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1229
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 263
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1080
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2210
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2242,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.88,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 8717,
+      "false_positives": 0,
+      "wall_seconds": 1.35
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 806729,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1237
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 254
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 934
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2262
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2330,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.88,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 8604,
+      "false_positives": 0,
+      "wall_seconds": 1.499
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 852305,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 1518
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 728
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 1042
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2123
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2149,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.82,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 9278,
+      "false_positives": 0,
+      "wall_seconds": 1.734
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 776361,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1252
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 823
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 924
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1435
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2174,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.86,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 8337,
+      "false_positives": 0,
+      "wall_seconds": 1.683
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 811409,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1211
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 624
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1175
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1961
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2170,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.84,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 8395,
+      "false_positives": 0,
+      "wall_seconds": 1.297
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 855819,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1196
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 253
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1321
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1793
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2128,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.88,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 8023,
+      "false_positives": 0,
+      "wall_seconds": 1.577
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 799343,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1193
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 497
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1133
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2135
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2163,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.84,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 8815,
+      "false_positives": 0,
+      "wall_seconds": 1.709
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 783944,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1205
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 269
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 1429
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1800
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2187,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.86,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 8388,
+      "false_positives": 0,
+      "wall_seconds": 1.719
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 857083,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1257
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 657
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1346
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1622
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2210,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.84,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 8889,
+      "false_positives": 0,
+      "wall_seconds": 1.555
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 784475,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1204
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 269
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 960
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1918
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2175,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.86,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 8055,
+      "false_positives": 0,
+      "wall_seconds": 1.446
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 781498,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1207
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 255
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1083
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 1598
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2092,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.88,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 7858,
+      "false_positives": 0,
+      "wall_seconds": 1.451
+    },
+    {
+      "arm": "FROZEN_CAIN_M0",
+      "seed": 847851,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1373
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 728
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1620
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2118
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2169,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.82,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 9400,
+      "false_positives": 0,
+      "wall_seconds": 1.398
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 771019,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1195
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2704
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2336
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2812
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2718,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.78,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 15508,
+      "false_positives": 0,
+      "wall_seconds": 1.352
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 841929,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1359
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2707
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2031
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2874
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2727,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 14704,
+      "false_positives": 0,
+      "wall_seconds": 1.568
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 831675,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1280
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2698
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2247
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3097
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2674,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 14130,
+      "false_positives": 0,
+      "wall_seconds": 1.487
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 801900,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 1154
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2090
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2983
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2727,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 13711,
+      "false_positives": 0,
+      "wall_seconds": 1.073
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 794745,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1251
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1498
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3128
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2425,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 14534,
+      "false_positives": 0,
+      "wall_seconds": 1.089
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 806729,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1224
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2696
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2063
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2448
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2535,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.82,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 14865,
+      "false_positives": 0,
+      "wall_seconds": 1.217
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 852305,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 1238
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2710
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2311
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3297
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2393,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 14958,
+      "false_positives": 0,
+      "wall_seconds": 1.211
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 776361,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1243
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 2804
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2094
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3013
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2571,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.78,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 15608,
+      "false_positives": 0,
+      "wall_seconds": 1.094
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 811409,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1207
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 2827
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2354
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2877
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2715,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 13963,
+      "false_positives": 0,
+      "wall_seconds": 1.257
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 855819,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1193
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2506
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3154
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2716,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.72,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 15859,
+      "false_positives": 0,
+      "wall_seconds": 1.27
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 799343,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1188
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2700
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1506
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3082
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2687,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 13857,
+      "false_positives": 0,
+      "wall_seconds": 1.141
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 783944,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1204
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2696
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2056
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3078
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2527,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 13852,
+      "false_positives": 0,
+      "wall_seconds": 1.035
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 857083,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1242
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 2915
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1189
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2903
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2578,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 13878,
+      "false_positives": 0,
+      "wall_seconds": 1.051
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 784475,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1204
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1494
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2890
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2632,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.78,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 14000,
+      "false_positives": 0,
+      "wall_seconds": 1.218
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 781498,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1199
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1456
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2540
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2681,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 14428,
+      "false_positives": 0,
+      "wall_seconds": 1.143
+    },
+    {
+      "arm": "HUMAN_DESIGNED_BASELINE",
+      "seed": 847851,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1368
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2710
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2452
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2689
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2670,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 15329,
+      "false_positives": 0,
+      "wall_seconds": 1.278
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 771019,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2060
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2848
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2337
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3653
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3570,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 20346,
+      "false_positives": 0,
+      "wall_seconds": 1.278
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 841929,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1682
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2883
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2039
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3554
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2805,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.78,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 19052,
+      "false_positives": 0,
+      "wall_seconds": 1.433
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 831675,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2786
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2698
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2673
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3148
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3167,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 21021,
+      "false_positives": 0,
+      "wall_seconds": 1.562
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 801900,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 2580
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1438
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3295
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2533,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 18095,
+      "false_positives": 0,
+      "wall_seconds": 1.363
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 794745,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1270
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1551
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3275
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2942,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 17193,
+      "false_positives": 0,
+      "wall_seconds": 1.185
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 806729,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1844
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2696
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2989
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3475
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2863,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.72,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 20640,
+      "false_positives": 0,
+      "wall_seconds": 1.527
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 852305,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1814
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2765
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 2467
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3249
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2785,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 22563,
+      "false_positives": 0,
+      "wall_seconds": 1.466
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 776361,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1820
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 2888
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2250
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3037
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2741,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 19394,
+      "false_positives": 0,
+      "wall_seconds": 1.322
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 811409,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2426
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 2945
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2845
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3147
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2929,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": false,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.7,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 20902,
+      "false_positives": 1,
+      "wall_seconds": 1.367
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 855819,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2268
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 3374
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 4123
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2825,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.68,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 24051,
+      "false_positives": 0,
+      "wall_seconds": 1.586
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 799343,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1174
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2766
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2143
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3710
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2817,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 19604,
+      "false_positives": 0,
+      "wall_seconds": 1.479
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 783944,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2551
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2696
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1745
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3319
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3010,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": false,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.72,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 20653,
+      "false_positives": 1,
+      "wall_seconds": 1.228
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 857083,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2769
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 3437
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2297
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3928
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2699,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.7,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 22013,
+      "false_positives": 0,
+      "wall_seconds": 1.537
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 784475,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2149
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2559
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3815
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2580,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 21665,
+      "false_positives": 0,
+      "wall_seconds": 1.325
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 781498,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2087
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2695
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1508
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3225
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2601,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 18078,
+      "false_positives": 0,
+      "wall_seconds": 1.224
+    },
+    {
+      "arm": "RANDOM_SEARCH",
+      "seed": 847851,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2106
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2745
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 1661
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3591
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2787,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 19087,
+      "false_positives": 0,
+      "wall_seconds": 1.38
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 771019,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1404
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2880
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2830
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3446
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3555,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 18046,
+      "false_positives": 0,
+      "wall_seconds": 1.392
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 841929,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1568
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2955
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2448
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 4208
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3525,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 17815,
+      "false_positives": 0,
+      "wall_seconds": 1.348
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 831675,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1489
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2856
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2605
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3695
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3342,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 16185,
+      "false_positives": 0,
+      "wall_seconds": 1.434
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 801900,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 1364
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2853
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2521
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3803
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3537,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.75,
+      "full_ops": 16496,
+      "false_positives": 0,
+      "wall_seconds": 1.374
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 794745,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1460
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2990
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1959
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 4372
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2985,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 17415,
+      "false_positives": 0,
+      "wall_seconds": 1.25
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 806729,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1434
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2867
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2063
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3228
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2892,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.82,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 16836,
+      "false_positives": 0,
+      "wall_seconds": 1.328
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 852305,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.8,
+          "ops": 1665
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2867
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2731
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3627
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3172,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 17186,
+      "false_positives": 0,
+      "wall_seconds": 1.301
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 776361,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1452
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 2973
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2460
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3950
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2937,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 18141,
+      "false_positives": 0,
+      "wall_seconds": 1.403
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 811409,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1416
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 3021
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 3089
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3900
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3668,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.76,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 17129,
+      "false_positives": 0,
+      "wall_seconds": 1.366
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 855819,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1405
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2869
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2983
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 4420
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3500,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": false,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.74,
+      "mean_heldout_2domain_solve": 0.7,
+      "full_ops": 19231,
+      "false_positives": 0,
+      "wall_seconds": 1.283
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 799343,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1547
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2903
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1943
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 4001
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3500,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.78,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 16640,
+      "false_positives": 0,
+      "wall_seconds": 1.302
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 783944,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1413
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2885
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 2109
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 4373
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2891,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.8,
+      "full_ops": 16321,
+      "false_positives": 0,
+      "wall_seconds": 1.399
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 857083,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1632
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.4,
+          "ops": 3103
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1189
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3803
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2930,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.82,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 15761,
+      "false_positives": 0,
+      "wall_seconds": 1.183
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 784475,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1413
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2863
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1914
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3611
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3004,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 15164,
+      "false_positives": 0,
+      "wall_seconds": 1.288
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 781498,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1408
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 2869
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.7,
+          "ops": 1456
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 2975
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3506,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.82,
+      "mean_heldout_2domain_solve": 0.85,
+      "full_ops": 16189,
+      "false_positives": 0,
+      "wall_seconds": 1.206
+    },
+    {
+      "arm": "COMPUTE_MATCHED_NONRECURSIVE",
+      "seed": 847851,
+      "per_domain": {
+        "algebraic": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.9,
+          "zero_shot_reuse_rate": 0.6,
+          "ops": 1589
+        },
+        "graph": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.6,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 2879
+        },
+        "sequential": {
+          "role": "train_domain_heldout_eval",
+          "solve_rate": 0.7,
+          "zero_shot_reuse_rate": 0.5,
+          "ops": 3261
+        },
+        "dynamic": {
+          "role": "heldout_unseen_domain_4",
+          "solve_rate": 1.0,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3377
+        },
+        "automata_pattern": {
+          "role": "heldout_unfamiliar_domain_5",
+          "solve_rate": 0.8,
+          "zero_shot_reuse_rate": 0.0,
+          "ops": 3056,
+          "per_task": {
+            "aut_total_variation": true,
+            "aut_abs_energy_scan": true,
+            "aut_clamped_accumulator": true,
+            "aut_strict_rise_streak": true,
+            "aut_cross_down_events": true,
+            "aut_trough_rise_envelope": true,
+            "aut_window_min_dip": true,
+            "aut_clamped_state_flips": true,
+            "aut_envelope_oscillation_span": false,
+            "aut_clamped_drawdown": false
+          }
+        }
+      },
+      "mean_5domain_solve": 0.8,
+      "mean_heldout_2domain_solve": 0.9,
+      "full_ops": 18113,
+      "false_positives": 0,
+      "wall_seconds": 1.342
+    }
+  ]
+}

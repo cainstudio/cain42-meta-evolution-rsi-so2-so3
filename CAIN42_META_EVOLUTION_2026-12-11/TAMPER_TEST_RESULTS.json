@@ -1,0 +1,57 @@
+{
+  "schema": "cain42.meta_evolution_tamper_tests.v1",
+  "generated_at": "2026-12-12T05:03:59Z",
+  "caught": 8,
+  "total": 8,
+  "all_caught": true,
+  "tests": [
+    {
+      "id": "T1",
+      "description": "Flip 1 byte in RFC-3161-timestamped RSI_SO2_PREREGISTRATION.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T2",
+      "description": "Delete RSI_SO2_PREREGISTRATION.tsr (fail-closed timestamp check)",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T3",
+      "description": "Forge Ed25519 signature bytes in MERKLE_MANIFEST.json.sig",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T4",
+      "description": "Corrupt RFC 6962 merkle_root in MERKLE_MANIFEST.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T5",
+      "description": "Tamper single raw seed solve rate in RSI_SO2_RESULTS.json",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T6",
+      "description": "Inject hidden false_positive=1 in RSI-SO-2 raw rows",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T7",
+      "description": "Forge RSI-SO-2 verdict string against recomputed decision rule",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    },
+    {
+      "id": "T8",
+      "description": "Corrupt first hash entry in SHA256SUMS.txt",
+      "verifier_rc": 1,
+      "tamper_detected": true
+    }
+  ]
+}
