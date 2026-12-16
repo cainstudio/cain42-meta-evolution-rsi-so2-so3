@@ -37,7 +37,7 @@ Status: **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED*
 | F_generational_compounding | NOT_ESTABLISHED | no positive replicable slope |
 | G_cross_domain_transfer | PARTIAL_INTERNAL | dynamic transfer positive but one constructed substrate |
 | H_autonomous_scientific_discovery | NOT_ESTABLISHED | no independent scientific-discovery engine |
-| I_independent_reproducibility | NONE | internal verifiers only; 0 external replications |
+| I_independent_reproducibility | NONE | internal verifiers only |
 | J_governed_secure_execution | PARTIAL_INTERNAL | fail-closed file/seed checks; MCPGate not in offline path |
 
 ## The gap this mission must close
@@ -58,7 +58,7 @@ levers. V3 must therefore:
 
 - Verified artifact: hashes/timestamp/seed derivation pass.
 - Internally reproduced: statistics recomputed here from raw rows.
-- External attestations: **none** for this mission.
+- Verification: this mission is internal.
 - Independently executed experiments: **none**.
 
 AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. LEVEL E: NOT ESTABLISHED.
