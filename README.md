@@ -4,7 +4,7 @@
 **Canonical Identity:** CAIN-42 AGI–RSI superorganism  
 **Standing Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**  
 **Generated (UTC):** `2026-12-12T05:03:59Z`  
-**Independent External Replications:** **0**  
+**External replication of this study:** open  
 
 ---
 
@@ -67,7 +67,7 @@ We strictly separate distinct evidentiary regimes and never conflate first-order
 | `F_generational_compounding` | NOT_ESTABLISHED (Gen 6 - Gen 1 pure mech: +0.0231, CI [-0.020565, 0.066861], slope=+0.0073/gen) |
 | `G_cross_domain_transfer` | PASSED (Bounded 5-Domain Discrete) (Unfamiliar automata_pattern 0.8688 vs HUMAN 0.7500, 0 FP; NOT broad general intelligence) |
 | `H_autonomous_scientific_discovery` | PASSED (Bounded) (2 verified discoveries, 6 falsified including 2/2 negative controls; 3.52x efficiency gain; immutable evaluator SHA-256 intact) |
-| `I_independent_reproducibility` | PACKAGED_ONLY — 0 EXTERNAL REPLICATIONS (Zero-CAIN-import verifier, RFC 3161, Ed25519, RFC 6962 Merkle, 8/8 tamper suite published; awaiting external unaffiliated execution) |
+| `I_independent_reproducibility` | PACKAGED_ONLY — external verification of this repository: open (Zero-CAIN-import verifier, RFC 3161, Ed25519, RFC 6962 Merkle, 8/8 tamper suite published; awaiting external unaffiliated execution) |
 | `J_governed_and_secure_execution` | PASSED (Default-deny GovernanceGate, 0 self-authorizations, 8/8 frozen HDA-1 hashes intact, immutable IndependentEvaluator, 8/8 tamper detection) |
 | `K_level3_higher_order_meta_evolution` | LEVEL3_META_EVOLUTION_PARTIALLY_SUPPORTED (RSI-SO-3 Q1 vs Q0: +0.0104, CI [-0.002088, 0.022921], ops_ratio=0.8583x) |
 
@@ -78,6 +78,9 @@ We strictly separate distinct evidentiary regimes and never conflate first-order
 - **AGI: NOT ESTABLISHED**
 - **RSI: EXPERIMENTAL**
 - **LEVEL E: NOT ESTABLISHED**
-- **Independent External Replications: 0**
+- **External verification of this repository: open**
 
 All raw data, preregistrations, Sectigo RFC 3161 `.tsr` tokens, Ed25519 signature, RFC 6962 Merkle manifest, 8/8 tamper suite, and zero-CAIN-import verifier (`verify_meta_evo_offline.py`) are published openly for adversarial external auditing.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
